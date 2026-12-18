@@ -1,0 +1,6 @@
+ID_Pelanggan,Kategori Produk,Revenue,Tanggal Transaksi,Wilayah,Rating Kepuasan
+C001,Elektronik,5000000,2026-01-10,Jakarta,5
+C002,Fashion,750000,2026-01-11,Bandung,4
+C003,Elektronik,,2026-01-12,Surabaya,5
+C004,Makanan,250000,2026-01-13,Jakarta,3
+C005,Fashion,900000,2026-01-14,Medan,4
